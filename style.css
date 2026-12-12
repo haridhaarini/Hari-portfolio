@@ -1,8 +1,3 @@
-
-/* =====================================
-   1. BASIC CSS
-===================================== */
-
 * {
     margin: 0;
     padding: 0;
@@ -17,20 +12,13 @@ body {
     line-height: 1.6;
 }
 
-
-/* =====================================
-   2. HEADER SECTION
-===================================== */
-
 header {
     width: 100%;
     padding: 20px 8%;
     background-color: #0f172a;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -64,9 +52,6 @@ nav {
     color: #38bdf8;
 }
 
-
-/* Menu Button */
-
 .menu-btn {
     display: none;
     padding: 8px 15px;
@@ -76,9 +61,6 @@ nav {
     border-radius: 5px;
     cursor: pointer;
 }
-
-
-/* Theme Button */
 
 #theme-btn {
     padding: 9px 15px;
@@ -94,15 +76,9 @@ nav {
     background-color: white;
 }
 
-
-/* =====================================
-   3. HOME SECTION
-===================================== */
-
 .home {
     min-height: 90vh;
     padding: 80px 10%;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -135,16 +111,11 @@ nav {
     margin-bottom: 25px;
 }
 
-
-/* Contact Me Button */
-
 .btn {
     display: inline-block;
     padding: 12px 25px;
-
     background-color: #0284c7;
     color: white;
-
     text-decoration: none;
     border-radius: 5px;
     transition: 0.3s;
@@ -154,9 +125,6 @@ nav {
     background-color: #0f172a;
 }
 
-
-/* Social Links */
-
 .social-links {
     margin-top: 25px;
 }
@@ -164,7 +132,6 @@ nav {
 .social-links a {
     display: inline-block;
     margin-right: 15px;
-
     color: #0284c7;
     text-decoration: none;
     font-weight: bold;
@@ -173,11 +140,6 @@ nav {
 .social-links a:hover {
     color: #0f172a;
 }
-
-
-/* =====================================
-   4. PROFILE IMAGE
-===================================== */
 
 .home-image {
     display: flex;
@@ -188,19 +150,11 @@ nav {
 .profile-image {
     width: 300px;
     height: 300px;
-
     border-radius: 50%;
     object-fit: cover;
-
     border: 6px solid #38bdf8;
-
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
 }
-
-
-/* =====================================
-   5. COMMON SECTION CSS
-===================================== */
 
 section {
     padding: 70px 10%;
@@ -212,11 +166,6 @@ section {
     color: #0f172a;
     margin-bottom: 40px;
 }
-
-
-/* =====================================
-   6. ABOUT SECTION
-===================================== */
 
 .about {
     background-color: white;
@@ -233,11 +182,6 @@ section {
     line-height: 1.9;
 }
 
-
-/* =====================================
-   7. EDUCATION SECTION
-===================================== */
-
 .education {
     background-color: #f0f9ff;
 }
@@ -251,12 +195,9 @@ section {
 .education-box {
     background-color: white;
     padding: 25px;
-
     border-radius: 10px;
     border-left: 5px solid #0284c7;
-
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
-
     transition: 0.3s;
 }
 
@@ -284,11 +225,6 @@ section {
     color: #475569;
 }
 
-
-/* =====================================
-   8. SKILLS SECTION
-===================================== */
-
 .skills {
     background-color: white;
 }
@@ -302,12 +238,9 @@ section {
 .skill-box {
     background-color: #f0f9ff;
     padding: 25px;
-
     text-align: center;
     border-radius: 10px;
-
     border-bottom: 4px solid #0284c7;
-
     transition: 0.3s;
 }
 
@@ -327,11 +260,6 @@ section {
     font-size: 16px;
 }
 
-
-/* =====================================
-   9. PROJECTS SECTION
-===================================== */
-
 .projects {
     background-color: #f0f9ff;
 }
@@ -345,12 +273,9 @@ section {
 .project-box {
     background-color: white;
     padding: 30px;
-
     border-radius: 10px;
     border-top: 5px solid #0284c7;
-
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
-
     transition: 0.3s;
 }
 
@@ -373,11 +298,6 @@ section {
     color: #0f172a;
     margin-top: 15px;
 }
-
-
-/* =====================================
-   10. CONTACT SECTION
-===================================== */
 
 .contact {
     background-color: white;
@@ -407,16 +327,10 @@ section {
     text-decoration: underline;
 }
 
-
-/* =====================================
-   11. CONTACT FORM
-===================================== */
-
 .contact-form {
     max-width: 600px;
     margin: auto;
     padding: 30px;
-
     background-color: #f0f9ff;
     border-radius: 10px;
 }
@@ -432,10 +346,8 @@ section {
     width: 100%;
     padding: 13px;
     margin-bottom: 15px;
-
     border: 1px solid #cbd5e1;
     border-radius: 5px;
-
     font-size: 16px;
     font-family: Arial, sans-serif;
 }
@@ -453,13 +365,10 @@ section {
 
 .contact-form button {
     padding: 12px 30px;
-
     background-color: #0284c7;
     color: white;
-
     border: none;
     border-radius: 5px;
-
     font-size: 16px;
     cursor: pointer;
     transition: 0.3s;
@@ -469,15 +378,9 @@ section {
     background-color: #0f172a;
 }
 
-
-/* =====================================
-   12. FOOTER SECTION
-===================================== */
-
 footer {
     background-color: #0f172a;
     color: white;
-
     text-align: center;
     padding: 20px;
 }
@@ -485,11 +388,6 @@ footer {
 footer p {
     font-size: 15px;
 }
-
-
-/* =====================================
-   13. DARK MODE
-===================================== */
 
 body.dark-mode {
     background-color: #111827;
@@ -562,13 +460,7 @@ body.dark-mode .contact-form textarea {
     border-color: #64748b;
 }
 
-
-/* =====================================
-   14. TABLET RESPONSIVE DESIGN
-===================================== */
-
 @media screen and (max-width: 992px) {
-
     header {
         padding: 20px 4%;
     }
@@ -597,16 +489,9 @@ body.dark-mode .contact-form textarea {
     .skills-container {
         grid-template-columns: repeat(2, 1fr);
     }
-
 }
 
-
-/* =====================================
-   15. MOBILE RESPONSIVE DESIGN
-===================================== */
-
 @media screen and (max-width: 768px) {
-
     header {
         flex-wrap: wrap;
         gap: 15px;
@@ -627,14 +512,11 @@ body.dark-mode .contact-form textarea {
 
     .nav-links {
         display: none;
-
         width: 100%;
         flex-direction: column;
-
         background-color: #1e293b;
         padding: 15px;
         margin-top: 10px;
-
         gap: 15px;
     }
 
@@ -645,9 +527,6 @@ body.dark-mode .contact-form textarea {
     #theme-btn {
         margin-left: auto;
     }
-
-
-    /* Home */
 
     .home {
         flex-direction: column-reverse;
@@ -672,9 +551,6 @@ body.dark-mode .contact-form textarea {
         height: 230px;
     }
 
-
-    /* Common Sections */
-
     section {
         padding: 55px 6%;
     }
@@ -682,9 +558,6 @@ body.dark-mode .contact-form textarea {
     .section-title {
         font-size: 28px;
     }
-
-
-    /* Education */
 
     .education-container {
         grid-template-columns: 1fr;
@@ -694,29 +567,16 @@ body.dark-mode .contact-form textarea {
         grid-column: auto;
     }
 
-
-    /* Skills */
-
     .skills-container {
         grid-template-columns: 1fr 1fr;
     }
 
-
-    /* Projects */
-
     .projects-container {
         grid-template-columns: 1fr;
     }
-
 }
 
-
-/* =====================================
-   16. SMALL MOBILE RESPONSIVE DESIGN
-===================================== */
-
 @media screen and (max-width: 480px) {
-
     header {
         padding: 15px 5%;
     }
@@ -769,5 +629,4 @@ body.dark-mode .contact-form textarea {
         font-size: 14px;
         word-break: break-word;
     }
-
 }
